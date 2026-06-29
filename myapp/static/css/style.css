@@ -1,0 +1,82 @@
+h2{
+    text-align: center;
+}
+table{
+    width: 70%;
+    border-collapse:collapse ;
+    margin-top:15px;
+    background: blue;
+    color: aliceblue;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    margin-left: 100px;
+    
+
+}
+
+th{
+    padding: 10px;
+    background-color: darkgreen;
+
+}
+td{
+    padding: 5px;
+
+}
+.form-base{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: antiquewhite;
+    margin-left: 100px;
+    padding: 20px;
+    margin-right: 100px;
+}
+label {
+    font-weight: bold;
+}
+input{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: antiquewhite;
+}
+button{
+    padding: 16px;
+    width:200px;
+    background: green;
+    border: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+button:hover{
+background:blueviolet;
+}
+.btn-add {
+/* background: brown; */
+color: lightblue;
+margin-bottom: 16px;
+padding: 8px;
+border-radius: 10px;
+text-decoration: none;
+}
+.button-home{
+    width: 170px;
+    background:greenyellow;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    padding: 15px;
+    text-decoration: none;
+}
+.btn_delete{
+    border-radius:10px;
+    margin-bottom: 10px;
+    padding: 12px;
+    width: 100px;
+    text-decoration: none;
+    /* background: dark rgb(8, 6, 121); */
+
+    
+}
